@@ -58,6 +58,8 @@ python3 hygiene.py example.com
 - **Verified or not said.** The only leak report this code will produce is one where the response
   body actually matched the file type it claims to be.
 
+Docs: <https://amerra2867.github.io/site-craft-scanners/> (GitHub Pages, built by CI on every push)
+
 ## Hosted
 
 A hosted version of the craft score is free, 30 checks a minute:
